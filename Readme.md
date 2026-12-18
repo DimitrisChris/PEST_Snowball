@@ -39,13 +39,14 @@ This folder contains all the paper figures of the paper. For each figure produce
 
 
 ## Cite
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344430 
 
 If you use this code in your project, please cite:
 
-@article{blablabla,
+@article{
   title={Optimizing Snowball Referrals in Expert Surveys},
-  author={Christopolou, Dimitris and Jose, Alex and Campi, Marta},
-  journal={Available at ..},
-  year={2024}
+  author={Christopoulos, Dimitris and Jose, Alex and Campi, Marta},
+  journal={PLOS One},
+  year={2026}
 }
 
