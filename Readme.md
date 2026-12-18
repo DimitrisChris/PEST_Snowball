@@ -1,7 +1,9 @@
 # Optimizing Snowball Referrals in Expert Surveys
 This repository is linked to the methodology developed in the paper with title
 
-**"Optimizing Snowball Referrals in Expert Surveys"**. The pdf for the paper is available at this url https://.. or provided in the folder "paper", where it is also possibile to find the Supplementary Materials.
+**"Optimizing Snowball Referrals in Expert Surveys"**. 
+The pdf for the paper is available at this url 
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344430
 
 ## **Abstract**
 
